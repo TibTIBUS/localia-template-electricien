@@ -1,4 +1,4 @@
-# Localia — Template Électricien
+# Thibaut Marie — Template Électricien
 
 Template de site vitrine one-page destiné aux artisans électriciens. Il est conçu pour montrer immédiatement trois bénéfices : être trouvé localement sur Google, rassurer le visiteur et transformer la visite en appel ou en demande de devis.
 
